@@ -14,7 +14,7 @@ ws.onmessage = () => {
 // Update the single number at 10 Hz (every 100 ms)
 setInterval(() => {
   const now = performance.now();
-  const cutoff = now - 1000;
+  const cutoff = now - 5000;
 
   while (strikeTimestamps.length > 0 && strikeTimestamps[0] < cutoff) {
     strikeTimestamps.shift();
